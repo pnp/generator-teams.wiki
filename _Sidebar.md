@@ -1,4 +1,4 @@
-* [Home](Home.md)
+* [Home](/Home.md)
 * [Releases](Releases.md)
 * [Get Started](Get-Started.md)
 * Tutorials
