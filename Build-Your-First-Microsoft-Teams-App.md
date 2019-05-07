@@ -1,6 +1,6 @@
 # Build your First Microsoft Teams App
 
-In this tutorial we will walk through creating your very first Microsoft Teams app using the Microsoft Teams Yeoman generator. It assumes that you have [enabled side-loading of Microsoft Teams apps](Setup-Tenant.md) in Microsoft Teams as well as have installed [all the pre-requsities](Setup-Machine.md).
+In this tutorial we will walk through creating your very first Microsoft Teams app using the Microsoft Teams Yeoman generator. It assumes that you have [enabled side-loading of Microsoft Teams apps](./Setup-Tenant) in Microsoft Teams as well as have installed [all the pre-requsities](./Setup-Machine).
 
 ## Generate your project
 
@@ -27,7 +27,7 @@ The next set of questions will be based on your selection of items previously. F
 
 ## Add some code to your tab
 
-Once the generator is done you can open up the solution in your favorite code editor. Take a minute or two and familiarize yourself with how the code is organized - you can read more about that in the [Project Structure](./Project-Structure.md) documentation.
+Once the generator is done you can open up the solution in your favorite code editor. Take a minute or two and familiarize yourself with how the code is organized - you can read more about that in the [Project Structure](./Project-Structure) documentation.
 
 Your Tab will be located in the `./src/app/scripts/myFirstAppTab/MyFirstAppTab.tsx` file. This is the TypeScript React based class for your Tab. Locate the `render()` method and add a line of code inside the `<PanelBody>` control so it looks like this:
 
