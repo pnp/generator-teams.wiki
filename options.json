@@ -1,0 +1,25 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "{{{subitems}}}\n"
+  },
+  "rules": {
+    "exclude": [
+      "Manifest-Versions.md",
+      "Project-Structure.md",
+      "Setup-Machine.md",
+      "Setup-Tenant.md"
+    ],
+    "order": [
+      "Home.md",
+      "Get-Started.md",
+      "Build-Your-First-Microsoft-Teams-App.md"
+    ]
+  },
+  "separator": "@",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
