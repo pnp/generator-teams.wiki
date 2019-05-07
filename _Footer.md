@@ -1,0 +1,1 @@
+[![npm version](https://badge.fury.io/js/generator-teams.svg)](https://www.npmjs.com/package/generator-teams) [![#YoTeams](https://img.shields.io/twitter/url/https/yoteams.svg?label=%23YoTeams)](https://twitter.com/search?q=%23yoteams)
