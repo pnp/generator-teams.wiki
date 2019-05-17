@@ -2,7 +2,8 @@
 
 The Microsoft Teams Apps generator supports the following Microsoft Teams Apps manifest versions:
 
-* **1.3** - latest supported version
+* **1.3**
+* **1.4** - latest supported version
 * **devPreview** - includes unsupported developer preview features of Microsoft Teams, generally not recommended for productions scenarios
 
 When creating a new app using the generator you will be asked which version to use.
@@ -23,4 +24,17 @@ The following versions can be upgraded using the generator.
 
 | Source version | Target version |
 |----------------|----------------|
-| 1.3 | devPreview |
+| 1.3 | 1.4, devPreview |
+| 1.4 | devPreview |
+| devPreview | n/a |
+
+
+## Feature support for the different versions
+
+This table describes what features are supported, and implemented in the generator, for the different versions of the Microsoft Teams manifest
+
+| Version | Tab | Connectors | Bots | Outgoing Webhooks | Messaging Extensions |
+|---------|-----|------------|------|-------------------|----------------------|
+| 1.3 | Yes | Yes | Yes | Yes | Search based |
+| 1.4 | Yes | Yes | Yes | Yes | Search and action based |
+| devPreview | Yes | Yes | Yes + audio/video calling| Yes | Search and action based, and context |    
