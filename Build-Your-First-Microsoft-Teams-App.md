@@ -11,7 +11,7 @@ The first question is about your project name, you can leave it as is by pressin
 
 The following step asks for a title of your project, this title will be used in the manifest and description of your app. And then you will be asked for a company name, which also will be used in the manifest.
 
-The fith question asks you about what version of the manifest you want to use. For this tutorial select `v1.3`, which is the current general available schema.
+The fith question asks you about what version of the manifest you want to use. For this tutorial select `v1.5`, which is the current general available schema.
 
 After this the generator will ask you for what items you want to add to your project. You can select a single one or any combination of items. For now, just select *a Tab*.
 ![item selection](images/teams-first-app-2.png)
@@ -23,7 +23,7 @@ The generator has a lot of built-in advanced features that you can opt-in or opt
 
 In order to make logging easy for you, you will also be asked if you want to use Azure Application Insights for logging. If you choose Yes, you will need to provide a Azure Application Insights key. For this tutorial opt-out of using Application Insights.
 
-The next set of questions will be based on your selection of items previously. For a tab you only need to provide a name. Once you have provided this name the generator will generate the project and install all dependencies. This will take a minute or two.
+The next set of questions will be based on your selection of items previously. For a tab you only need to provide a name and optionally choose if you want to be able to use this app as a SharePoint Online web part. Once you have provided this name the generator will generate the project and install all dependencies. This will take a minute or two.
 
 ## Add some code to your tab
 

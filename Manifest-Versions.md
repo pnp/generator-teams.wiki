@@ -22,11 +22,11 @@ To upgrade an existing project, re-run the generator (`yo teams`) in your projec
 
 The following versions can be upgraded using the generator.
 
-| Source version | Target version |
+| Source version | Target versions |
 |----------------|----------------|
-| 1.3 | 1.4, devPreview |
-| 1.4 | devPreview |
-| devPreview | n/a |
+| `1.3` | `1.4`, `devPreview` |
+| `1.4` | `devPreview` |
+| `devPreview` | n/a |
 
 
 ## Feature support for the different versions
@@ -35,6 +35,6 @@ This table describes what features are supported, and implemented in the generat
 
 | Version | Tab | Connectors | Bots | Outgoing Webhooks | Messaging Extensions |
 |---------|-----|------------|------|-------------------|----------------------|
-| 1.3 | Yes | Yes | Yes | Yes | Search based |
-| 1.4 | Yes | Yes | Yes | Yes | Search and action based |
-| devPreview | Yes | Yes | Yes + audio/video calling| Yes | Search and action based, and context |    
+| `1.3` | *Yes* | Yes | Yes | Yes | Search based |
+| `1.4` | Yes + SharePoint config| Yes | Yes | Yes | Search and action based |
+| `devPreview` | Yes + SharePoint config | Yes | Yes + audio/video calling| Yes | Search and action based, and context |    

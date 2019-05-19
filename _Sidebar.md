@@ -2,6 +2,7 @@
   * [Releases](./Releases)
     * [Latest release 2.7.1](./Release-notes-2.7.1)
   * [Get Started](./Get-Started)
-  * Tutorials
+  * [Tutorials](./Tutorials)
     * [Build Your First Microsoft Teams App](./Build-Your-First-Microsoft-Teams-App)
+    * [Build a SharePoint Online Provider Hosted Web Part](./Build-a-SharePoint-Online-Provider-Hosted-Web-Part)
   * [Manifest versions](./Manifest-Versions)

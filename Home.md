@@ -3,8 +3,13 @@
 This is the home page and documentation for the **generator-teams** Yeoman generator that scaffolds Microsoft Teams Apps projects based on TypeScript, node.js and React with support for
 
 * Microsoft Teams Tabs
+  - Including support for configuring Tabs as SharePoint Web Parts of full page applications
 * Microsoft Bot Framework Bots
+  - Based on Bot Framework 4.0
+  - Support for calling (audio and video)
 * Microsoft Teams Message extensions and actions
+  - Multiple configuration options using adaptive cards, task modules, static parameters
+  - Support for configuration and settings
 * Microsoft Teams and Outlook connectors
 * Microsoft Teams outgoing web hooks
 
