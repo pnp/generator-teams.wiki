@@ -7,3 +7,4 @@ Detailed descriptions can always be found in the [CHANGELOG.md](https://github.c
 ## Release notes
 
 * [2.7.1](./Release-notes-2.7.1) - 2019-05-08
+* [2.8.0](./Release-notes-2.8.0) - 2019-05-20
