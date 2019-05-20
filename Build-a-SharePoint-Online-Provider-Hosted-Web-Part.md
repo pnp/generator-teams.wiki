@@ -1,6 +1,6 @@
 # Build a SharePoint Online Provider Hosted Web Part
 
-> NOTE: required `generator-teams` version `2.7.2` or higher.
+> NOTE: required `generator-teams` version `2.8.0` or higher.
 
 This tutorials will guide you through the steps on how to create a Microsoft Teams app with a configurable tab that you can upload to the SharePoint App Catalog and use as a web part or as a single part app page.
 
