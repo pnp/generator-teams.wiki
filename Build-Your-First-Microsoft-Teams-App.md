@@ -1,6 +1,6 @@
 # Build your First Microsoft Teams App
 
-In this tutorial we will walk through creating your very first Microsoft Teams app using the Microsoft Teams Yeoman generator. It assumes that you have [enabled side-loading of Microsoft Teams apps](./Setup-Tenant) in Microsoft Teams as well as have installed [all the pre-requsities](./Setup-Machine).
+In this tutorial we will walk through creating your very first Microsoft Teams app using the Microsoft Teams Yeoman generator. It assumes that you have [enabled side-loading of Microsoft Teams apps](./Setup-Tenant) in Microsoft Teams as well as have installed [all the prerequisites](./Setup-Machine).
 
 ## Generate your project
 
@@ -56,7 +56,7 @@ To run your app you use the `gulp serve` command. This will build and start a lo
 You should now be able to browse to `http://localhost:3007/myFirstAppTab/` to ensure that your tab is rendering. However, not in Microsoft Teams yet.
 ![](images/teams-first-app-3.png)
 
-## Run your app in Microsoft Tems
+## Run your app in Microsoft Teams
 
 Microsoft Teams does not allow you to have your app hosted on localhost, so you need to either publish it to a public URL or use a proxy such as ngrok.
 
