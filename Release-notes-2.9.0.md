@@ -2,6 +2,8 @@
 
 *Date released: 2019-06-14*
 
+> 2.9.0 has been deprecated - please install [2.9.1](./Release-notes-2.9.1)
+
 This release was focused on bringing the generator up to Microsoft Teams manifest version 1.5 and add support for the latest Microsoft Teams JavaScript SDK. 
 
 It also contains a refactored build pipeline (Gulp tasks) in order to improve stability and performance, as well as to prepare for future versions of the generator where we plan to include an upgrade path for existing projects. Now each component (client side, server side, CSS, manifest etc) are built independently and incremental builds are only done when changed, while using `gulp serve` or `gulp ngrok-serve`.

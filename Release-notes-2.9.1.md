@@ -2,7 +2,7 @@
 
 *Date released: 2019-06-15*
 
-Hot fix for version [2.9.0](/Release-notes-2.9.1). See [2.9.0 release notes for all details](./Release-notes-2.9.1)
+Hot fix for version [2.9.0](/Release-notes-2.9.0). See [2.9.0 release notes for all details](./Release-notes-2.9.0)
 
 ## Updates and changes
 The 2.9.1 is a hotfix for 2.9.0, due to a postinstall command causing issues.
@@ -24,5 +24,5 @@ npm install generator-teams --global
 And to install this version specifically use:
 
 ``` bash
-npm install generator-teams@2.9.0 --global
+npm install generator-teams@2.9.1 --global
 ```
