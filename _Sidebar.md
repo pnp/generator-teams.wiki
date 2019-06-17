@@ -5,4 +5,5 @@
   * [Tutorials](./Tutorials)
     * [Build Your First Microsoft Teams App](./Build-Your-First-Microsoft-Teams-App)
     * [Build a SharePoint Online Provider Hosted Web Part](./Build-a-SharePoint-Online-Provider-Hosted-Web-Part)
+    * [Build a Connector for Microsoft Teams](./Build-a-connector-for-Microsoft-Teams)
   * [Manifest versions](./Manifest-Versions)
