@@ -7,3 +7,7 @@ This tutorial walks you through the steps to create a simple Microsoft Teams App
 ## [Build a SharePoint Online Provider Hosted Web Part](./Build-a-SharePoint-Online-Provider-Hosted-Web-Part)
 
 This tutorial guides you how to create a Microsoft Teams app with a Tab that you can use as a Web Part or Single Part App Page in SharePoint Online.
+
+##  [Build a Connector for Microsoft Teams](./Build-a-connector-for-Microsoft-Teams)
+
+This tutorial shows you how to create a Connector for Microsoft Teams.
