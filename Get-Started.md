@@ -5,6 +5,7 @@
 * [Setup your Office 365 tenant](./Setup-Tenant)
 * [Setup your machine](./Setup-Machine)
 * [Build your first Microsoft Teams App](./Build-Your-First-Microsoft-Teams-App)
+* [Build a Connector for Microsoft Teams](./Build-a-connector-for-Microsoft-Teams)
 
 ## Project details
 
