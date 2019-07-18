@@ -38,6 +38,6 @@ This table describes what features are supported, and implemented in the generat
 | Version | Tab | Connectors | Bots | Outgoing Webhooks | Messaging Extensions |
 |---------|-----|------------|------|-------------------|----------------------|
 | `1.3` | *Yes* | Yes | Yes | Yes | Search based |
-| `1.4` | Yes + SharePoint config| Yes | Yes | Yes | Search and action based |
-| `1.5` | Yes + SharePoint config| Yes | Yes | Yes | Search and action based, and context |
-| `devPreview` | Yes + SharePoint config | Yes | Yes + audio/video calling| Yes | Search and action based, and context |    
+| `1.4` | Yes + SharePoint config + static/personal| Yes | Yes | Yes | Search and action based |
+| `1.5` | Yes + SharePoint config+ static/personal | Yes | Yes | Yes | Search and action based, and context |
+| `devPreview` | Yes + SharePoint config + static/personal | Yes | Yes + audio/video calling| Yes | Search and action based, and context |    

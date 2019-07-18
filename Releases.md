@@ -8,4 +8,6 @@ Detailed descriptions can always be found in the [CHANGELOG.md](https://github.c
 
 * [2.7.1](./Release-notes-2.7.1) - 2019-05-08
 * [2.8.0](./Release-notes-2.8.0) - 2019-05-20
-* [2.9.0](./Release-notes-2.9.0) - 2019-05-20
+* [2.9.0](./Release-notes-2.9.0) - 2019-06-14
+* [2.9.1](./Release-notes-2.9.1) - 2019-06-15
+* [2.10.0](./Release-notes-2.10.0) - 2019-07-18
