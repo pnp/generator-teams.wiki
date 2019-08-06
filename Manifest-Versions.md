@@ -35,9 +35,9 @@ The following versions can be upgraded using the generator.
 
 This table describes what features are supported, and implemented in the generator, for the different versions of the Microsoft Teams manifest
 
-| Version | Tab | Connectors | Bots | Outgoing Webhooks | Messaging Extensions |
-|---------|-----|------------|------|-------------------|----------------------|
-| `1.3` | *Yes* | Yes | Yes | Yes | Search based |
-| `1.4` | Yes + SharePoint config + static/personal| Yes | Yes | Yes | Search and action based |
-| `1.5` | Yes + SharePoint config+ static/personal | Yes | Yes | Yes | Search and action based, and context |
-| `devPreview` | Yes + SharePoint config + static/personal | Yes | Yes + audio/video calling| Yes | Search and action based, and context |    
+| Version | Tab | Connectors | Bots | Outgoing Webhooks | Messaging Extensions | Localization |
+|---------|-----|------------|------|-------------------|----------------------|--------------|
+| `1.3` | Yes | Yes | Yes | Yes | Search based | n/a |
+| `1.4` | Yes + SharePoint config + static/personal| Yes | Yes | Yes | Search and action based | n/a |
+| `1.5` | Yes + SharePoint config+ static/personal | Yes | Yes | Yes | Search and action based, and context | Yes |
+| `devPreview` | Yes + SharePoint config + static/personal | Yes | Yes + audio/video calling| Yes | Search and action based, and context | Yes |   
