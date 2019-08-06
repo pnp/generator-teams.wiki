@@ -18,7 +18,7 @@ The 2.10.0 release introduces these new features and changes
 
 * Fixed invalid payload error in the bot welcome card
 
-For full details see the [change log](https://github.com/OfficeDev/generator-teams/blob/2a938465d6a0a2cad92eec065ca9d4f8be84455b/CHANGELOG.md).
+For full details see the [change log](https://github.com/OfficeDev/generator-teams/blob/a373629f98b398553c51d68ad135d7fd5447a540/CHANGELOG.md).
 
 ## How to install
 
@@ -31,5 +31,5 @@ npm install generator-teams --global
 And to install this version specifically use:
 
 ``` bash
-npm install generator-teams@2.9.1 --global
+npm install generator-teams@2.10.0 --global
 ```
