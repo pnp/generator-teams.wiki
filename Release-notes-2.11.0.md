@@ -2,6 +2,9 @@
 
 *Date released: 2019-08-06*
 
+> 2.11.0 has been deprecated - please install [2.11.1](./Release-notes-2.11.1)
+
+
 This release introduces one major feature - the option of including localization to your Microsoft Teams App, which requires manifest version 1.5 and higher. Initial support for [upgrading projects](./Upgrading-projects) created by earlier versions of the generator has also been introduced. Note that upgrading projects will only work for projects created generator 2.9 and later. 
 
 ## Updates and changes
