@@ -11,7 +11,7 @@ The 2.8.0 release introduces these new features
 * Added an option to not include configuration for messaging extensions. Note, only action messaging extension can have the config option.
 * Added support for publishing a Tab as a SharePoint Web Part or Full Page Application (requires `v1.4`+)
 
-For full details see the [change log](https://github.com/OfficeDev/generator-teams/blob/7c45f921ef44af81a909295724a4dd387f4bc1e1/CHANGELOG.md).
+For full details see the [change log](https://github.com/pnp/generator-teams/blob/7c45f921ef44af81a909295724a4dd387f4bc1e1/CHANGELOG.md).
 
 ## How to install
 

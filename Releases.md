@@ -2,7 +2,7 @@
 
 This is the release history of the Microsoft Teams Apps generator.
 
-Detailed descriptions can always be found in the [CHANGELOG.md](https://github.com/OfficeDev/generator-teams/blob/master/CHANGELOG.md) file or each branch.
+Detailed descriptions can always be found in the [CHANGELOG.md](https://github.com/pnp/generator-teams/blob/master/CHANGELOG.md) file or each branch.
 
 ## Release notes
 

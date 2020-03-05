@@ -8,10 +8,10 @@ This release is a bug fix for [2.11.0](./Release-notes-2.11.0)
 
 The 2.11.1 includes the following fixes:
 
-* Fixed an issue where invalid localization info was written to the manifest ([#81](https://github.com/OfficeDev/generator-teams/issues/81))
+* Fixed an issue where invalid localization info was written to the manifest ([#81](https://github.com/pnp/generator-teams/issues/81))
 * Fixed some issues with typings for the `inquirer` package
 
-For full details see the [change log](https://github.com/OfficeDev/generator-teams/blob/50f553d3a8bfd0c75af966e8060f48f145d73385/CHANGELOG.md).
+For full details see the [change log](https://github.com/pnp/generator-teams/blob/50f553d3a8bfd0c75af966e8060f48f145d73385/CHANGELOG.md).
 
 ## How to install
 

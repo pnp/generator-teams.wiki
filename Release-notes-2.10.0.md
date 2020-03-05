@@ -18,7 +18,7 @@ The 2.10.0 release introduces these new features and changes
 
 * Fixed invalid payload error in the bot welcome card
 
-For full details see the [change log](https://github.com/OfficeDev/generator-teams/blob/a373629f98b398553c51d68ad135d7fd5447a540/CHANGELOG.md).
+For full details see the [change log](https://github.com/pnp/generator-teams/blob/a373629f98b398553c51d68ad135d7fd5447a540/CHANGELOG.md).
 
 ## How to install
 

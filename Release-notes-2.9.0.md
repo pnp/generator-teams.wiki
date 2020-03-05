@@ -30,7 +30,7 @@ The 2.9.0 release introduces these new features
 * Updated `gulpfile.js` to use the `$schema` defined in the manifest file for validation and the `SCHEMAS` object only as backup
 * Clarified some questions that the users is adding Message Extension commands, rather than new message extensions
 
-For full details see the [change log](https://github.com/OfficeDev/generator-teams/blob/52907a4e2cae0fc8e9c1bf873f6891f878a20e6d/CHANGELOG.md).
+For full details see the [change log](https://github.com/pnp/generator-teams/blob/52907a4e2cae0fc8e9c1bf873f6891f878a20e6d/CHANGELOG.md).
 
 ## How to install
 

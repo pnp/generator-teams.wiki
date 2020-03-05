@@ -20,7 +20,7 @@ Bot Framework 4.7 as well as using a new client side component framework - Micro
 * Added compression support for HTTP requests
 * Integration tests first version, `npm run test-integration` (#103)
 
-For full details see the [change log](https://github.com/OfficeDev/generator-teams/blob/50f553d3a8bfd0c75af966e8060f48f145d73385/CHANGELOG.md).
+For full details see the [change log](https://github.com/pnp/generator-teams/blob/50f553d3a8bfd0c75af966e8060f48f145d73385/CHANGELOG.md).
 
 ## How to upgrade an existing project
 

@@ -15,7 +15,7 @@ The 2.11.0 release introduces these new features and changes
 * Added generator version in `.yo-rc.json` - to be used when upgrading core files
 * Added support for upgrading of core build files
 
-For full details see the [change log](https://github.com/OfficeDev/generator-teams/blob/2a938465d6a0a2cad92eec065ca9d4f8be84455b/CHANGELOG.md).
+For full details see the [change log](https://github.com/pnp/generator-teams/blob/2a938465d6a0a2cad92eec065ca9d4f8be84455b/CHANGELOG.md).
 
 ## How to install
 

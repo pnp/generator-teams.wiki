@@ -11,7 +11,7 @@ The 2.9.1 is a hotfix for 2.9.0, due to a postinstall command causing issues.
 
 * Removed `postinstall` npm command
 
-For full details see the [change log](https://github.com/OfficeDev/generator-teams/blob/64d9d44e3da10055d660efb8993b9966ae41e214/CHANGELOG.md).
+For full details see the [change log](https://github.com/pnp/generator-teams/blob/64d9d44e3da10055d660efb8993b9966ae41e214/CHANGELOG.md).
 
 ## How to install
 
