@@ -28,13 +28,7 @@ For full details see the [change log](https://github.com/pnp/generator-teams/blo
 
 ## How to upgrade an existing project
 
-Due to breaking changes in this project cannot be upgraded by using the upgrade option in the generator.
-
-It is recommended that you create a new project with the `2.12+` generator and manually move/copy your solution over.
-
-* **manifest.json** && **.env** - can be copied over as is
-* **scripts/*** - all React pages has to be updated to use the new `@fluentui/react` component
-* **bots** - bots has to changed so that they extend [`TeamsActivityHandler`](https://github.com/wictorwilen/express-msteams-host)
+Only projects generated with generator `2.12+` can be upgraded with this version. For more details see the [2.12.0 Release notes](Release-notes-2.12.0).
 
 ## How to install
 
