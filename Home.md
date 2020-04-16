@@ -4,6 +4,7 @@ This is the home page and documentation for the **generator-teams** Yeoman gener
 
 * Microsoft Teams Tabs
   - Including support for configuring Tabs as SharePoint Web Parts of full page applications
+ - Including support for Single-Sign-On Tabs
 * Microsoft Bot Framework Bots
   - Based on Bot Framework 4.7
   - Support for calling (audio and video)

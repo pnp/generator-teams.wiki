@@ -43,5 +43,5 @@ npm install generator-teams --global
 And to install this version specifically use:
 
 ``` bash
-npm install generator-teams@2.11.1 --global
+npm install generator-teams@2.12.0 --global
 ```
