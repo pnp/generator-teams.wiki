@@ -6,6 +6,7 @@
 * [Setup your machine](./Setup-Machine)
 * [Build your first Microsoft Teams App](./Build-Your-First-Microsoft-Teams-App)
 * [Build a Connector for Microsoft Teams](./Build-a-connector-for-Microsoft-Teams)
+* [Build a Tab with Single-Sign-On Support](./Build-a-Tab-with-SSO-support)
 
 ## Project details
 
