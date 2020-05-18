@@ -4,4 +4,4 @@ In order to build applications for Microsoft Teams you need to have access to an
 
 ## Enabling Microsoft Teams Apps and sideloading
 
-Enabling custom apps for Microsoft Teams is done via the [Microsoft 365 admin center, https://admin.microsoft.com](https://admin.microsoft.com). Select *Show all...*, then expand *Settings* and finally select *Services & add-ins*. In the list of alternatives select *Microsoft Teams*. Under "Tenant-wide settings" expand *Apps* and select **Allow external apps in Microsoft Teams** and **Allow sideloading of external apps**. When done select *Save*.
+Enabling custom apps for Microsoft Teams is done via the [Microsoft Teams admin center, https://admin.teams.microsoft.com](https://admin.teams.microsoft.com). Use the navigation on the left hand side and choose *Teams apps* > *Setup policies*. To allow all users to sideload applications you should modify the *Global* policy to allow **Upload custom apps**. To only allow a subset of users to use side loading, then create a new policy with the setting and then assign that policy to the users you want to be able to sideload.

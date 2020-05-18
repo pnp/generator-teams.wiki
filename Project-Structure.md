@@ -35,5 +35,3 @@ The folder called `web` contains all the files required for the web application,
 > Note: most components does not require any modification of the actual html files as they are pure client side React components.
 
 The `scripts` folder contains all the client-side code, also with a folder for each component. The file called `client.ts` inside the `scripts` folder must contain exports of all client side React components so that they can be loaded in the html files.
-
-

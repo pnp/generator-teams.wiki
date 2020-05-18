@@ -39,5 +39,6 @@ This table describes what features are supported, and implemented in the generat
 |---------|-----|------------|------|-------------------|----------------------|--------------|
 | `1.3` | Yes | Yes | Yes | Yes | Search based | n/a |
 | `1.4` | Yes + SharePoint config + static/personal| Yes | Yes | Yes | Search and action based | n/a |
-| `1.5` | Yes + SharePoint config+ static/personal | Yes | Yes | Yes | Search and action based, and context | Yes |
-| `devPreview` | Yes + SharePoint config + static/personal | Yes | Yes + audio/video calling| Yes | Search and action based, and context | Yes |   
+| `1.5` | Yes + SharePoint config+ static/personal, SSO | Yes | Yes | Yes | Search and action based, and context | Yes |
+| `1.6` | Yes + SharePoint config+ static/personal, SSO | Yes | Yes | Yes | Search and action based, and context | Yes |
+| `devPreview` | Yes + SharePoint config + static/personal, SSO | Yes | Yes + audio/video calling| Yes | Search and action based, and context | Yes |

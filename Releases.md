@@ -6,11 +6,46 @@ Detailed descriptions can always be found in the [CHANGELOG.md](https://github.c
 
 ## Release notes
 
-* [2.7.1](./Release-notes-2.7.1) - 2019-05-08
-* [2.8.0](./Release-notes-2.8.0) - 2019-05-20
-* [2.9.0](./Release-notes-2.9.0) - 2019-06-14 (*deprecated*)
-* [2.9.1](./Release-notes-2.9.1) - 2019-06-15
-* [2.10.0](./Release-notes-2.10.0) - 2019-07-18
-* [2.11.0](./Release-notes-2.11.0) - 2019-08-06 (*deprecated*)
-* [2.11.1](./Release-notes-2.11.1) - 2019-08-14
-* [2.12.0](./Release-notes-2.12.0) - TODO
+| Version | Release date | Upgrades | Tag | Notes |
+| - | - | -| - | - |
+| [2.7.1](./Release-notes-2.7.1) | 2019-05-08 | n/a |||
+| [2.8.0](./Release-notes-2.8.0) | 2019-05-20 | n/a |||
+| [2.9.0](./Release-notes-2.9.0) | 2019-06-14 | to 2.11.1 || *deprecated* |
+| [2.9.1](./Release-notes-2.9.1) | 2019-06-15 | to 2.11.1 |||
+| [2.10.0](./Release-notes-2.10.0) | 2019-07-18 | to 2.11.1 |||
+| [2.11.0](./Release-notes-2.11.0) | 2019-08-06 | to 2.11.1 || *deprecated* |
+| [2.11.1](./Release-notes-2.11.1) | 2019-08-14 | n/a | ||
+| [2.12.0](./Release-notes-2.12.0)  | 2020-03-15 | to 2.14.0 |||
+| [2.13.0](./Release-notes-2.13.0)  | 2020-04-16 | to 2.14.0 |||
+| [2.14.0](./Release-notes-2.14.0)  | 2020-05-18|  |**latest**||
+
+## How to install a specific version
+
+Execute the following using the version or tag of your choice
+
+Using version:
+
+``` bash
+npm install -g generator-teams@2.13.0
+```
+
+Using tag:
+
+``` bash
+npm install -g generator-teams@latest
+```
+
+
+## How to run a specific version using npx
+
+Install `npx` globally
+
+``` bash
+npm install -g npx
+```
+
+Execute the following using the version of your choice
+
+``` bash
+npx -p yo -p generator-teams@2.13.0 -- yo teams
+```

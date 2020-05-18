@@ -10,7 +10,11 @@ Projects can be updated either automatically using the generator or manually.
 
 ## Automatically upgrade a project
 
-Microsoft Teams apps projects created by Yo Teams (from version 2.9) can automatically be updated by running the generator once again over the project (starting from version 2.11). 
+Microsoft Teams apps projects created by Yo Teams (from version 2.9) can automatically be updated by running the generator once again over the project (starting from version 2.11).
+
+### Upgrade notes
+
+> NOTE: See each specific [release note](./Releases) for more details.
 
 When running the generator using `yo teams` on an existing project you will be prompted if you want to continue - select *Yes* to continue the upgrade. If the project can be updated the next question asks you if you want to update the *build system core files* - select *Yes* to allow the generator to update the necessary files. Before you do this you should ensure that you have your source files under source control, so that you can inspect and potentially revert any changes being done by the generator.
 
