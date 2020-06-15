@@ -29,7 +29,7 @@ For full details see the [change log](https://github.com/pnp/generator-teams/blo
 
 ## How to upgrade an existing project
 
-After upgrading an existing project it is highly recommended that you install/upgrade the following packages, to the latest available cersion, and it is also a requirement if any additional features (such as tabs) has been added to the project during or after the upgrade.
+After upgrading an existing project it is highly recommended that you install/upgrade the following packages, to the latest available version, and it is also a requirement if any additional features (such as tabs) has been added to the project during or after the upgrade.
 
 * [express-msteams-host](https://www.npmjs.com/package/express-msteams-host)
 * [msteams-react-base-component](https://www.npmjs.com/package/msteams-react-base-component)

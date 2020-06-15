@@ -4,7 +4,8 @@ The Microsoft Teams Apps generator supports the following Microsoft Teams Apps m
 
 * **1.3**
 * **1.4**
-* **1.5** - latest supported version
+* **1.5**
+* **1.6** - latest supported version
 * **devPreview** - includes unsupported developer preview features of Microsoft Teams, generally not recommended for productions scenarios
 
 When creating a new app using the generator you will be asked which version to use.
@@ -23,13 +24,13 @@ To upgrade an existing project, re-run the generator (`yo teams`) in your projec
 
 The following versions can be upgraded using the generator.
 
-| Source version | Target versions |
-|----------------|----------------|
-| `1.3` | `1.4`, `1.5`, `devPreview` |
-| `1.4` | `1.5`, `devPreview` |
-| `1.5` | `devPreview` |
-| `devPreview` | n/a |
-
+| Source version | Target versions | Comment |
+|----------------|----------------|---|
+| `1.3` | `1.4`, `1.5`, `devPreview` | Not longer available in Yo Teams since v 2.14.0 |
+| `1.4` | `1.5`, `devPreview` | Not longer available in Yo Teams since v 2.14.0 |
+| `1.5` | `1.5`, `devPreview` | |
+| `1.6` | `devPreview` | |
+| `devPreview` | n/a | |
 
 ## Feature support for the different versions
 

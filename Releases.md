@@ -17,7 +17,8 @@ Detailed descriptions can always be found in the [CHANGELOG.md](https://github.c
 | [2.11.1](./Release-notes-2.11.1) | 2019-08-14 | n/a | ||
 | [2.12.0](./Release-notes-2.12.0)  | 2020-03-15 | to 2.14.0 |||
 | [2.13.0](./Release-notes-2.13.0)  | 2020-04-16 | to 2.14.0 |||
-| [2.14.0](./Release-notes-2.14.0)  | 2020-05-18|  |**latest**||
+| [2.14.0](./Release-notes-2.14.0)  | 2020-05-18| to 2.15.0 |||
+| [2.15.0](./Release-notes-2.15.0)  | 2020-06-20|  |**latest**||
 
 ## How to install a specific version
 
