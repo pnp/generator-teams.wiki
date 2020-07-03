@@ -77,7 +77,7 @@ The configuration interface is being loaded and you are asked to choose a color,
 
 ## Test the connector
 
-When the proeject was generated a test end-point for your connector was created. You can invoke by navigating to the generated ngrok hostname and append `/api/connector/ping`. 
+When the project was generated a test end-point for your connector was created. You can invoke by navigating to the generated ngrok hostname and append `/api/connector/ping`. 
 ![Ping the connector](images/teams-connector-10.png).
 
 This HTTP GET request should invoke all your configured connectors and send a message to the channel where configured. Return to the *General* channel and verify that the Connector card has been added as a new conversation.
