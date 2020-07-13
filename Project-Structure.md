@@ -1,6 +1,6 @@
 # Project Structure
 
-The generated project from the Microsof Teams Apps generator has the following project and file/folder structure.
+The generated project from the Microsoft Teams Apps generator has the following project and file/folder structure.
 
 ## The root folder
 
