@@ -20,7 +20,7 @@ The source folder contains your code and is divided into two main folders: `app`
 
 ### The `manifest` folder
 
-The `manifest` folder contains the manifest file (`manifest.json`) as well as the two required logos. The manifst file uses replaceable tokens.
+The `manifest` folder contains the manifest file (`manifest.json`) as well as the two required logos. The manifest file uses replaceable tokens.
 
 ### The `app` folder
 
