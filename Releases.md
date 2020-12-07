@@ -19,7 +19,8 @@ Detailed descriptions can always be found in the [CHANGELOG.md](https://github.c
 | [2.13.0](./Release-notes-2.13.0)  | 2020-04-16 | to 2.14.0 |||
 | [2.14.0](./Release-notes-2.14.0)  | 2020-05-18| to 2.16.0 |||
 | [2.15.0](./Release-notes-2.15.0)  | 2020-06-20| to 2.16.0 |||
-| [2.16.0](./Release-notes-2.16.0)  | 2020-10-28|  |**latest**||
+| [2.16.0](./Release-notes-2.16.0)  | 2020-10-28|  |||
+| [2.17.1](./Release-notes-2.16.0)  | 2020-12-07| n/a |**latest**||
 
 ## How to install a specific version
 
@@ -28,7 +29,7 @@ Execute the following using the version or tag of your choice
 Using version:
 
 ``` bash
-npm install -g generator-teams@2.13.0
+npm install -g generator-teams@2.17.1
 ```
 
 Using tag:
@@ -48,5 +49,5 @@ npm install -g npx
 Execute the following using the version of your choice
 
 ``` bash
-npx -p yo -p generator-teams@2.13.0 -- yo teams
+npx -p yo -p generator-teams@2.17.1 -- yo teams
 ```

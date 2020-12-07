@@ -1,6 +1,6 @@
   * [Home](./Home)
   * [Releases](./Releases)
-    * [Latest release 2.16.0](./Release-notes-2.16.0)
+    * [Latest release 2.17.1](./Release-notes-2.17.1)
   * [Get Started](./Get-Started)
   * [Tutorials](./Tutorials)
     * [Build Your First Microsoft Teams App](./Build-Your-First-Microsoft-Teams-App)

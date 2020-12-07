@@ -16,4 +16,3 @@ This tutorial shows you how to create a Connector for Microsoft Teams.
 
 This tutorial will guide you through all required steps to configure, scaffold and run a Tab with SSO support.
 
-

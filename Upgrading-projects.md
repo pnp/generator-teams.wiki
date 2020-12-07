@@ -12,6 +12,8 @@ Projects can be updated either automatically using the generator or manually.
 
 Microsoft Teams apps projects created by Yo Teams (from version 2.9) can automatically be updated by running the generator once again over the project (starting from version 2.11).
 
+Always check release notes for individual versions for upgrades, as some does not support upgrading.
+
 ### Upgrade notes
 
 > NOTE: See each specific [release note](./Releases) for more details.
@@ -28,7 +30,6 @@ Manually upgrading a project might be requried if you have made changes to the c
 
 To manually upgrade a project the best way is to create a new blank project using the latest generator. Then use a file comparison tool and compare the following files in the newly created project and the project you want to upgrade:
 
-* `deploy.cmd`
 * `gulpfile.js`
 * `gulp.config.js`
 * `package.json`
